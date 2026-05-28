@@ -15,7 +15,7 @@ This **Gaming SDK** repo exists to ship **versioned releases** of that combined 
 
 ## Getting started
 
-Use the README and docs in each linked repository for setup, keys, and API usage. This repo’s **Releases** (or Fab product page) are the source for the packaged plugin you add to your Unreal project’s `Plugins` folder.
+Use the README and docs in each linked repository for setup, keys, and API usage. This repo’s **Releases** (or Fab product page) are the source for the packaged plugin you add to your Unreal Engine project’s `Plugins` folder.
 
 ## Support
 
